@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✈️ VibeTravel — AI-Powered Travel Planner
 
 > A production-grade luxury travel planning SaaS web application built with the **MERN Stack** (MongoDB, Express, React, Node.js), **Google Gemini AI**, **React Leaflet (OpenStreetMap)**, and **Tailwind CSS**.
@@ -141,3 +142,6 @@ VibeTravel/
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
+=======
+# VibeTravel
+>>>>>>> fb5d23689b0b400559410528b58246b97d1c90f7
